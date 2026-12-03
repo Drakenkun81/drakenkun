@@ -1,0 +1,2 @@
+# Local secrets / testnet key material — NEVER commit
+.keypass
